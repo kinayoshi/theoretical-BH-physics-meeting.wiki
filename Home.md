@@ -2,6 +2,8 @@ Welcome to the Theoretical-BH-physics-meeting wiki!
 
 This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohei-inayoshi).
 
+participants: Xu Dewang, Shi Fangfei, Yong Gao, Ruancun Li, Wenxiu Li, Chang Liu, Haoyu Wang, Zhongfu Zhang
+
 # 20181010
 
 **Time**: Wednesday 15:30~16:30
