@@ -10,9 +10,9 @@ This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohe
 
 **To do**:
 1. making sure the meeting schedule.
-2. explaining the concepts and aims of the meeting (me).
-3. introduction of relevant papers (me).
-4. start to read a review paper (you)
+2. explaining the concepts and aims of the meeting (Kohei).
+3. introduction of relevant papers (Kohei).
+4. brief introduction of a review paper (Ruancun)
 
 **Papers**: 
 
