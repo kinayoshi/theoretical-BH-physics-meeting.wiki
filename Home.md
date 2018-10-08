@@ -4,7 +4,7 @@ This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohe
 
 # 20181010
 
-**Time**: Wednesday 15:30~17:30
+**Time**: Wednesday 15:30~16:30
 
 **Venue**: 2nd meeting room, KIAA
 
