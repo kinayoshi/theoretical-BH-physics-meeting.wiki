@@ -51,7 +51,9 @@ BH accretion:
 [Shakura & Sunyaev (1973)](http://cdsads.u-strasbg.fr/abs/1973A%26A....24..337S),
 [Quataert & Gruzinov (2000)](http://cdsads.u-strasbg.fr/abs/2000ApJ...545..842Q),
 [Park & Ricotti (2011)](http://cdsads.u-strasbg.fr/abs/2011ApJ...739....2P),
-[Inayoshi, Haiman & Ostriker (2016)](http://cdsads.u-strasbg.fr/abs/2016MNRAS.459.3738I),
+[Inayoshi, Haiman & Ostriker (2016)](http://cdsads.u-strasbg.fr/abs/2016MNRAS.459.3738I)
+
+Gravitational waves:
 
 
 
