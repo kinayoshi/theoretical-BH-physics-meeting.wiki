@@ -26,3 +26,19 @@ High-z star formation:
 [Hosokawa et al. (2013)](http://cdsads.u-strasbg.fr/abs/2013ApJ...778..178H),
 [Johnson et al. (2016)](http://cdsads.u-strasbg.fr/abs/2016PASA...33....7J),
 [Inayoshi & Omukai (2012)](http://cdsads.u-strasbg.fr/abs/2012MNRAS.422.2539I)
+
+Galaxy formation:
+[Rees & Ostriker (1977)]http://cdsads.u-strasbg.fr/abs/1977MNRAS.179..541R,
+[Dekel & Birnboim (2006)](http://cdsads.u-strasbg.fr/abs/2006MNRAS.368....2D),
+[Dekel, Sari & Ceverino (2009)](http://cdsads.u-strasbg.fr/abs/2009ApJ...703..785D),
+[Mo, Mao & White (1998)](http://cdsads.u-strasbg.fr/abs/1998MNRAS.295..319M),
+[Thompson et al. (2005)](http://cdsads.u-strasbg.fr/abs/2005ApJ...630..167T),
+[Pritchard & Furlanetto (2007)](http://cdsads.u-strasbg.fr/abs/2007MNRAS.376.1680P),
+[Madau & Dickinson (2014)](http://cdsads.u-strasbg.fr/abs/2014ARA%26A..52..415M),
+
+BH growth:
+[Eisenstein & Loeb (1995)](http://cdsads.u-strasbg.fr/abs/1995ApJ...443...11E),
+[Di Matteo (2012)](http://cdsads.u-strasbg.fr/abs/2012ApJ...745L..29D),
+[Yu & Tremaine (2002)](http://cdsads.u-strasbg.fr/abs/2002MNRAS.335..965Y),
+[Kormendy & Ho (2013)](http://cdsads.u-strasbg.fr/abs/2013ARA%26A..51..511K),
+
