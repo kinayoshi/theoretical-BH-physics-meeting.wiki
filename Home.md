@@ -4,10 +4,9 @@ This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohe
 
 **participants**: Xu Dewang, Shi Fangfei, Yong Gao, Ruancun Li, Wenxiu Li, Chang Liu, Haoyu Wang, Zhongfu Zhang
 
-**Time**: Wednesday 17:00~18:00
+**Time**: Wednesday 17:00~18:00 (fall semester in 2018)
 
 **Venue**: 2nd meeting room, KIAA
-
 
 # 20181017
 
