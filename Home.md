@@ -14,3 +14,11 @@ participants: Xu Dewang, Shi Fangfei, Yong Gao, Ruancun Li, Wenxiu Li, Chang Liu
 1. making sure the meeting schedule.
 2. explaining the concepts and aims of the meeting (Kohei).
 3. introduction of relevant papers (Kohei).
+
+**References**
+High-z star formation:
+[Hirano et al. (2014)](http://cdsads.u-strasbg.fr/abs/2014ApJ...781...60H)
+
+
+
+
