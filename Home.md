@@ -28,7 +28,7 @@ High-z star formation:
 [Inayoshi & Omukai (2012)](http://cdsads.u-strasbg.fr/abs/2012MNRAS.422.2539I)
 
 Galaxy formation:
-[Rees & Ostriker (1977)]http://cdsads.u-strasbg.fr/abs/1977MNRAS.179..541R,
+[Rees & Ostriker (1977)](http://cdsads.u-strasbg.fr/abs/1977MNRAS.179..541R),
 [Dekel & Birnboim (2006)](http://cdsads.u-strasbg.fr/abs/2006MNRAS.368....2D),
 [Dekel, Sari & Ceverino (2009)](http://cdsads.u-strasbg.fr/abs/2009ApJ...703..785D),
 [Mo, Mao & White (1998)](http://cdsads.u-strasbg.fr/abs/1998MNRAS.295..319M),
@@ -41,4 +41,18 @@ BH growth:
 [Di Matteo (2012)](http://cdsads.u-strasbg.fr/abs/2012ApJ...745L..29D),
 [Yu & Tremaine (2002)](http://cdsads.u-strasbg.fr/abs/2002MNRAS.335..965Y),
 [Kormendy & Ho (2013)](http://cdsads.u-strasbg.fr/abs/2013ARA%26A..51..511K),
+[Haiman (2013)](http://cdsads.u-strasbg.fr/abs/2013ASSL..396..293H),
+
+BH accretion:
+[Goodman & Tan (2004)](http://cdsads.u-strasbg.fr/abs/2004ApJ...608..108G),
+[Ohsuga et al. (2009)](http://cdsads.u-strasbg.fr/abs/2009PASJ...61L...7O),
+[Jiang et al. (2014)](http://cdsads.u-strasbg.fr/abs/2014ApJ...796..106J),
+[Narayan & Yi (1994)](http://cdsads.u-strasbg.fr/abs/1994ApJ...428L..13N),
+[Shakura & Sunyaev (1973)](http://cdsads.u-strasbg.fr/abs/1973A%26A....24..337S),
+[Quataert & Gruzinov (2000)](http://cdsads.u-strasbg.fr/abs/2000ApJ...545..842Q),
+[Park & Ricotti (2011)](http://cdsads.u-strasbg.fr/abs/2011ApJ...739....2P),
+[Inayoshi, Haiman & Ostriker (2016)](http://cdsads.u-strasbg.fr/abs/2016MNRAS.459.3738I),
+
+
+
 
