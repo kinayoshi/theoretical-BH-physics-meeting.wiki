@@ -15,8 +15,10 @@ participants: Xu Dewang, Shi Fangfei, Yong Gao, Ruancun Li, Wenxiu Li, Chang Liu
 2. explaining the concepts and aims of the meeting (Kohei).
 3. introduction of relevant papers (Kohei).
 
-**References**
+**References**:
+
 High-z star formation:
+
 [Hirano et al. (2014)](http://cdsads.u-strasbg.fr/abs/2014ApJ...781...60H),
 [Omukai et al. (2005)](http://cdsads.u-strasbg.fr/abs/2005ApJ...626..627O),
 [Yoshida et al. (2006)](http://cdsads.u-strasbg.fr/abs/2006ApJ...652....6Y),
