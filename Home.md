@@ -23,6 +23,7 @@ High-z star formation:
 [Yoshida et al. (2006)](http://cdsads.u-strasbg.fr/abs/2006ApJ...652....6Y),
 [Shang et al. (2010)](http://cdsads.u-strasbg.fr/abs/2010MNRAS.402.1249S),
 [Inayoshi et al. (2014)](http://cdsads.u-strasbg.fr/abs/2014MNRAS.445L.109I),
+[Bromm & Loeb (2003)](http://cdsads.u-strasbg.fr/abs/2003ApJ...596...34B),
 [Hosokawa et al. (2013)](http://cdsads.u-strasbg.fr/abs/2013ApJ...778..178H),
 [Johnson et al. (2016)](http://cdsads.u-strasbg.fr/abs/2016PASA...33....7J),
 [Inayoshi & Omukai (2012)](http://cdsads.u-strasbg.fr/abs/2012MNRAS.422.2539I)
