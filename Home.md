@@ -8,7 +8,7 @@ This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohe
 
 **Venue**: 2nd meeting room, KIAA
 
-**References**: [see here](https://github.com/kinayoshi/theoretical-BH-physics-meeting/wiki/Home/_edit#20181010)
+**References**: [see here](https://github.com/kinayoshi/theoretical-BH-physics-meeting/wiki/Home/#20181010)
 
 # 20181017
 
