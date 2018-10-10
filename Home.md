@@ -41,7 +41,7 @@ BH growth:
 [Di Matteo (2012)](http://cdsads.u-strasbg.fr/abs/2012ApJ...745L..29D),
 [Yu & Tremaine (2002)](http://cdsads.u-strasbg.fr/abs/2002MNRAS.335..965Y),
 [Kormendy & Ho (2013)](http://cdsads.u-strasbg.fr/abs/2013ARA%26A..51..511K),
-[Haiman (2013)](http://cdsads.u-strasbg.fr/abs/2013ASSL..396..293H),
+[Haiman (2013)](http://cdsads.u-strasbg.fr/abs/2013ASSL..396..293H)
 
 BH accretion:
 [Goodman & Tan (2004)](http://cdsads.u-strasbg.fr/abs/2004ApJ...608..108G),
@@ -51,7 +51,8 @@ BH accretion:
 [Shakura & Sunyaev (1973)](http://cdsads.u-strasbg.fr/abs/1973A%26A....24..337S),
 [Quataert & Gruzinov (2000)](http://cdsads.u-strasbg.fr/abs/2000ApJ...545..842Q),
 [Park & Ricotti (2011)](http://cdsads.u-strasbg.fr/abs/2011ApJ...739....2P),
-[Inayoshi, Haiman & Ostriker (2016)](http://cdsads.u-strasbg.fr/abs/2016MNRAS.459.3738I)
+[Inayoshi, Haiman & Ostriker (2016)](http://cdsads.u-strasbg.fr/abs/2016MNRAS.459.3738I),
+[Yuan & Narayan (2014)](http://cdsads.u-strasbg.fr/abs/2014ARA%26A..52..529Y)
 
 Gravitational waves:
 
