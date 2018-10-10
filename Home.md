@@ -2,13 +2,21 @@ Welcome to the Theoretical-BH-physics-meeting wiki!
 
 This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohei-inayoshi).
 
-participants: Xu Dewang, Shi Fangfei, Yong Gao, Ruancun Li, Wenxiu Li, Chang Liu, Haoyu Wang, Zhongfu Zhang
+**participants**: Xu Dewang, Shi Fangfei, Yong Gao, Ruancun Li, Wenxiu Li, Chang Liu, Haoyu Wang, Zhongfu Zhang
 
-# 20181010
-
-**Time**: Wednesday 15:30~16:30
+**Time**: Wednesday 17:00~18:00
 
 **Venue**: 2nd meeting room, KIAA
+
+
+# 20181017
+
+**speaker**: Yong Gao
+
+**paper**: [](),
+
+
+# 20181010
 
 **To do**:
 1. making sure the meeting schedule.
