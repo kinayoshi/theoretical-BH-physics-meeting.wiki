@@ -14,7 +14,7 @@ This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohe
 
 **speaker**: Yong Gao
 
-**paper**: [](),
+**paper**: [Shakura & Sunyaev (1973)](http://cdsads.u-strasbg.fr/abs/1973A%26A....24..337S),,
 
 
 # 20181010
@@ -62,7 +62,9 @@ BH accretion:
 [Quataert & Gruzinov (2000)](http://cdsads.u-strasbg.fr/abs/2000ApJ...545..842Q),
 [Park & Ricotti (2011)](http://cdsads.u-strasbg.fr/abs/2011ApJ...739....2P),
 [Inayoshi, Haiman & Ostriker (2016)](http://cdsads.u-strasbg.fr/abs/2016MNRAS.459.3738I),
-[Yuan & Narayan (2014)](http://cdsads.u-strasbg.fr/abs/2014ARA%26A..52..529Y)
+[Yuan & Narayan (2014)](http://cdsads.u-strasbg.fr/abs/2014ARA%26A..52..529Y),
+[Abramowicz et al. (1988)](http://cdsads.u-strasbg.fr/abs/1988ApJ...332..646A),
+[Watarai et al. (2000)](http://cdsads.u-strasbg.fr/abs/2000PASJ...52..133W)
 
 Gravitational waves:
 [Sesana et al. 2008](http://cdsads.u-strasbg.fr/abs/2008MNRAS.390..192S),
