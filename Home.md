@@ -14,7 +14,7 @@ This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohe
 
 **speaker**: Yong Gao
 
-**paper**: [Shakura & Sunyaev (1973)](http://cdsads.u-strasbg.fr/abs/1973A%26A....24..337S),,
+**paper**: [Shakura & Sunyaev (1973)](http://cdsads.u-strasbg.fr/abs/1973A%26A....24..337S),
 
 
 # 20181010
