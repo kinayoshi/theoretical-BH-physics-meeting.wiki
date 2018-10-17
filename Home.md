@@ -10,11 +10,17 @@ This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohe
 
 **References**: [see here](https://github.com/kinayoshi/theoretical-BH-physics-meeting/wiki/Home/#20181010)
 
+# 20181024
+
+**speaker**: Ruancun Li
+
+**paper**: []()
+
 # 20181017
 
 **speaker**: Yong Gao
 
-**paper**: [Shakura & Sunyaev (1973)](http://cdsads.u-strasbg.fr/abs/1973A%26A....24..337S),
+**paper**: [Shakura & Sunyaev (1973)](http://cdsads.u-strasbg.fr/abs/1973A%26A....24..337S)
 
 
 # 20181010
