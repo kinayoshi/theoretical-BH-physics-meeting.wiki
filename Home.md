@@ -77,4 +77,5 @@ Gravitational waves:
 [Haiman, Kocsis & Menou](http://cdsads.u-strasbg.fr/abs/2009ApJ...700.1952H),
 [LIGO 1st BBH detection](http://cdsads.u-strasbg.fr/abs/2016PhRvL.116f1102A),
 [LIGO astro-phys](http://cdsads.u-strasbg.fr/abs/2016ApJ...818L..22A),
-[LIGO O1 summary](http://cdsads.u-strasbg.fr/abs/2016PhRvX...6d1015A)
+[LIGO O1 summary](http://cdsads.u-strasbg.fr/abs/2016PhRvX...6d1015A),
+[Sesana 2016](http://cdsads.u-strasbg.fr/abs/2016PhRvL.116w1102S),
