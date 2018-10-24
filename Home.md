@@ -14,7 +14,7 @@ This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohe
 
 **speaker**: Ruancun Li
 
-**paper**: []()
+**paper**: [Abramowicz et al. (1988)](http://cdsads.u-strasbg.fr/abs/1988ApJ...332..646A)
 
 # 20181017
 
