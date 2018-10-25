@@ -10,6 +10,12 @@ This meeting is hosted by [Kohei Inayoshi](https://inayoshi0328.wixsite.com/kohe
 
 **References**: [see here](https://github.com/kinayoshi/theoretical-BH-physics-meeting/wiki/Home/#20181010)
 
+# 20181031
+
+**speaker**: Wenxiu Li
+
+**paper**: textbook Section 2.1.1. and 2.2
+
 # 20181024
 
 **speaker**: Ruancun Li
